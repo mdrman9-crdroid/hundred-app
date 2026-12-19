@@ -1,0 +1,12 @@
+{
+  "appId": "com.hundred.game",
+  "appName": "Hundred",
+  "webDir": "www",
+  "server": {
+    "url": "https://hundred-dfuxmw.freebuff.site",
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
